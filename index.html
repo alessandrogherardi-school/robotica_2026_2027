@@ -436,9 +436,57 @@
       background: #fff;
     }
 
+    /* Pulsanti download PDF e Video YouTube */
+    .btn-pdf-download {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      margin-top: 12px;
+      padding: 11px 16px;
+      background: #146c43;
+      color: #ffffff !important;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(20, 108, 67, 0.22);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .btn-pdf-download:hover {
+      background: #0d4a2e;
+      transform: translateY(-1px);
+    }
+    .btn-pdf-top {
+      width: auto;
+      margin-top: 0;
+      margin-bottom: 18px;
+      padding: 12px 20px;
+      font-size: 0.96rem;
+    }
+    .video-container {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #000;
+    }
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
     /* PRINT / PDF EXPORT STYLES */
     @media print {
-      nav.tabs, .header-actions, .timer-box, .no-print { display: none !important; }
+      nav.tabs, .header-actions, .timer-box, .no-print, .btn-pdf-download, .video-card { display: none !important; }
       body { background: #fff; font-size: 10.5pt; }
       header { background: #0d4a2e !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; padding: 14px; }
       main { margin: 10px auto; max-width: 100%; }
@@ -555,6 +603,19 @@
         </div>
       </figure>
     </div>
+
+    <div class="card video-card">
+      <span class="badge badge-red">Video Ufficiale</span>
+      <h3>🎬 Presentazione Campo e Missioni BIOGLOW™</h3>
+      <div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/YXyhSA-sfQg"
+          title="FIRST LEGO League BIOGLOW Video"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
   </section>
 
   <!-- ==================== SEZIONE 2: HARDWARE & SETUP E1-E3 ==================== -->
@@ -613,6 +674,9 @@
             </ul>
           </div>
         </figure>
+        <a class="btn-pdf-download" href="pdf/45834_E01_BI.pdf" target="_blank" rel="noopener" download>
+          📥 Scarica istruzioni di montaggio del motore
+        </a>
         <p>Inserisci due perni Technic neri ai lati del <strong>Double Motor</strong> e aggancialo verticalmente nella struttura centrale del tuo Grande Albero. Viene accoppiato con il Controller o il dispositivo dello <em>Specialist</em> per azionare l'elevatore delle risorse.</p>
       </div>
 
@@ -629,6 +693,9 @@
             </ul>
           </div>
         </figure>
+        <a class="btn-pdf-download" href="pdf/45834_E02_BI.pdf" target="_blank" rel="noopener" download>
+          📥 Scarica istruzioni di montaggio del motore
+        </a>
         <p>Incastra il <strong>Color Sensor</strong> (con la parte rosa rivolta verso l'interno/basso) nell'alloggiamento posteriore della tua <em>Young Forest</em>. Rileva l'inserimento del 4° token giallo per attivare il motore sull'alveare opposto.</p>
       </div>
 
@@ -645,6 +712,9 @@
             </ul>
           </div>
         </figure>
+        <a class="btn-pdf-download" href="pdf/45834_E03_BI.pdf" target="_blank" rel="noopener" download>
+          📥 Scarica istruzioni di montaggio del motore
+        </a>
         <p>Allinea l'ingranaggio del <strong>Single Motor</strong> ai due perni blu sull'Alveare della squadra avversaria e bloccalo ruotando verso il basso la levetta verde laterale. L'arbitro custodisce la Connection Card che lo collega al sensore E2.</p>
       </div>
     </div>
@@ -689,6 +759,7 @@
         <p><strong>Recupero veicolo incastrato:</strong> Se la Driving Base si blocca sul campo, il Driver avvisa l'arbitro e il Technician la recupera (i token trasportati sopra/dentro la base vengono rimossi dal gioco; quelli spinti restano dove si trovano).</p>
         <p><strong>Strumento Base (Manuale 45521 Driver):</strong> Controller con cornice protettiva e due leve superiori su ingranaggio centrale + veicolo compatto a due ruote grandi e ruotino posteriore con forca anteriore aperta per spingere i token.</p>
       </div>
+      <div>
       <figure class="img-box">
         <img src="images/08_driver_tool.jpg" alt="Strumento base Driver 45521" onclick="zoomImg(this)" />
         <figcaption>Kit 45521 Driver: Controller e Driving Base.</figcaption>
@@ -699,6 +770,10 @@
           </ul>
         </div>
       </figure>
+        <a class="btn-pdf-download" href="pdf/45521_Driver_BI.pdf" target="_blank" rel="noopener" download>
+          📥 Scarica istruzioni
+        </a>
+      </div>
     </div>
 
     <!-- OPERATOR -->
@@ -710,6 +785,7 @@
         <p><strong>Eccezioni al tocco manuale:</strong> Può prendere a mano i token se sono almeno in parte nella <em>Retrieval Zone</em> (zona tratteggiata esterna) oppure dopo averli estratti con uno strumento dalle <em>Mangrove Roots</em>.</p>
         <p><strong>Strumento Base (Manuale 45521 Operator):</strong> Pinza / raccoglitore meccanico con impugnatura verticale, grilletto superiore scorrevole e due rebbi inferiori a forca per afferrare o spingere i token oltre la barriera.</p>
       </div>
+      <div>
       <figure class="img-box">
         <img src="images/09_operator_tool.jpg" alt="Strumento base Operator 45521" onclick="zoomImg(this)" />
         <figcaption>Kit 45521 Operator: Pinza meccanica manuale.</figcaption>
@@ -720,6 +796,10 @@
           </ul>
         </div>
       </figure>
+        <a class="btn-pdf-download" href="pdf/45522_Operator_BI.pdf" target="_blank" rel="noopener" download>
+          📥 Scarica istruzioni
+        </a>
+      </div>
     </div>
 
     <!-- TECHNICIAN -->
@@ -731,6 +811,7 @@
         <p><strong>Manutenzione Driving Base:</strong> Può modificare la Driving Base e cambiare gli allegati quando questa si trova <strong>completamente</strong> dentro la sua area. Gli oggetti possono lasciare l'area verde solo tramite lo strumento robotico o la Driving Base.</p>
         <p><strong>Strumento Base (Manuale 45521 Technician):</strong> Catapulta / lanciatore su due gambe con rampa di scorrimento, braccio battente motorizzato con demoltiplica a ingranaggi e <em>Color Sensor</em> sulla base che attiva il lancio rilevando un colore.</p>
       </div>
+      <div>
       <figure class="img-box">
         <img src="images/10_technician_tool.jpg" alt="Strumento base Technician 45521" onclick="zoomImg(this)" />
         <figcaption>Kit 45521 Technician: Catapulta con motore e sensore colore.</figcaption>
@@ -741,6 +822,10 @@
           </ul>
         </div>
       </figure>
+        <a class="btn-pdf-download" href="pdf/45522_Technician_BI.pdf" target="_blank" rel="noopener" download>
+          📥 Scarica istruzioni
+        </a>
+      </div>
     </div>
 
     <!-- SPECIALIST -->
@@ -752,6 +837,7 @@
         <p><strong>Gestione token in area:</strong> Se dei token entrano nella sua area, può inserirli nel <em>Token Recycler</em> per rimetterli in campo. Se entra altro materiale, lo lascia lì per la Driving Base (senza toccarlo) o lo consegna all'arbitro (rimosso dal gioco).</p>
         <p><strong>Strumento Base (Manuale 45521 Specialist):</strong> Controller di precisione compatto con due pulsanti/joystick personalizzati per azionare con accuratezza l'elevatore del Grande Albero.</p>
       </div>
+      <div>
       <figure class="img-box">
         <img src="images/11_specialist_tool.jpg" alt="Strumento base Specialist 45521" onclick="zoomImg(this)" />
         <figcaption>Kit 45521 Specialist: Controller di precisione.</figcaption>
@@ -762,6 +848,10 @@
           </ul>
         </div>
       </figure>
+        <a class="btn-pdf-download" href="pdf/45522_Specialist_BI.pdf" target="_blank" rel="noopener" download>
+          📥 Scarica istruzioni
+        </a>
+      </div>
     </div>
   </section>
 
@@ -769,6 +859,10 @@
   <section id="tab-missioni" class="tab-panel">
     <h2 class="section-title">4. Missioni di Gioco, Punteggi ed Esempi Pratici</h2>
     <p class="section-subtitle">Legenda elementi: 🟡 <strong>Keystone Species</strong> (ingranaggi gialli) • 🔵 <strong>Resources</strong> (cupole azzurre) • 🟢 <strong>Invasive Species</strong> (creature verdi con un occhio).</p>
+
+    <a class="btn-pdf-download btn-pdf-top" href="pdf/fll-future-3-8-bioglow-game-missions.pdf" target="_blank" rel="noopener" download>
+      📥 Scarica PDF completo delle Missioni
+    </a>
 
     <!-- M01 -->
     <div class="split-row">
